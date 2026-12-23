@@ -1,6 +1,6 @@
 ---
 name: security-checklist
-description: A quick security gut-check before granting or requesting access, creating or sharing an API key or secret, writing a script that touches production, wiring a new integration, or sending personal data to a new third party. Names the risk and a narrower alternative, then the human decides. Use when someone asks for a role or permission bump, wants a key, is about to script against prod, adds an integration - and whenever you are about to propose one of those yourself.
+description: A quick security gut-check before granting or requesting access, creating or sharing an API key or secret, writing a script that touches production, wiring a new integration, installing a third-party skill, plugin or MCP server, or sending personal data to a new third party. Names the risk and a narrower alternative, then the human decides. Use when someone asks for a role or permission bump, wants a key, is about to script against prod, adds an integration, wants to install a skill or plugin from a directory - and whenever you are about to propose one of those yourself.
 ---
 
 # Security checklist
@@ -13,6 +13,7 @@ Not a blocker, not a lecture. A thirty-second pause before the kind of shortcut 
 - Creating, sharing or storing a key, token or password.
 - A script, query or migration that runs against production.
 - A new integration, webhook or third-party tool.
+- Installing a third-party skill, plugin or MCP server: it's instructions and code your agent will run with your permissions.
 - Personal data (names, emails, phones, addresses, IPs) leaving the system it lives in.
 - **You, the AI, about to suggest any of the above.** Run this before saying it out loud.
 
@@ -24,6 +25,7 @@ Not a blocker, not a lecture. A thirty-second pause before the kind of shortcut 
 4. **Production is not a playground.** Dry-run first, scope with a `WHERE`, run on a copy or staging, have a rollback. Read-only first if you're just looking.
 5. **Personal data travels light.** Send IDs and aggregates, not names and emails. A new third party receiving personal data needs a legal basis and a data processing agreement, not just an API key.
 6. **Someone else looks.** Anything touching auth, payments, personal data or infra gets a second pair of human eyes.
+7. **Read what you install.** A skill, plugin or MCP server is instructions and code your agent will follow with your permissions. Read every `SKILL.md` and every script it ships, and look for "run this first" steps that download or execute something. Pin a version or a commit. A download count, a trending list or a "safe" badge is not a review.
 
 ## How to answer
 

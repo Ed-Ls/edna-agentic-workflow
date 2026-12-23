@@ -102,6 +102,8 @@ npx skills@latest add Ed-Ls/edna-agentic-workflow -a claude-code
 
 The copy route brings the skills only: copy `agents/` into `.claude/agents/` yourself.
 
+**Read before you install.** This one or any other: a skill is instructions your agent will follow with your permissions. Edna is markdown and four short scripts (`skills/*/*/scripts/`, `scripts/`): ten minutes, and you'll know exactly what your agent will do. A download count or a "safe" badge is not a review.
+
 Then:
 
 1. Run `/init` in your repo, then paste the sections from `templates/CLAUDE.template.md` into the `CLAUDE.md` it created. Everything reads it.
