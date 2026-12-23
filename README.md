@@ -2,6 +2,8 @@
 
 *From fuzzy idea to merged PR, one artifact at a time.*
 
+![Edna's flow on a real example: pushback, PRD with four reviewers, plan, branch, code review, PR](docs/assets/edna-flow.gif)
+
 Edna is a Claude Code workflow for developers who are tired of leaving the same review comment twice.
 
 It's not a framework. It's not magic. It's a bunch of markdown files, a few shell scripts and one stubborn rule:
