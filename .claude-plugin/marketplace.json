@@ -1,0 +1,14 @@
+{
+  "name": "edna",
+  "owner": {
+    "name": "Eden Louis"
+  },
+  "description": "Edna: a Claude Code workflow that fixes things once. From fuzzy idea to merged PR, one artifact at a time.",
+  "plugins": [
+    {
+      "name": "edna",
+      "source": "./",
+      "description": "Spec-first flow, review, guardrails and learning for Claude Code, plus stack-specific skills for design systems, React and i18n."
+    }
+  ]
+}

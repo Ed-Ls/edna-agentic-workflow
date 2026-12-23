@@ -1,0 +1,5 @@
+{
+  "checkout.summary.pay-button": "Pay now",
+  "checkout.summary.items-count": "{count, plural, one {# item} other {# items}}",
+  "checkout.summary.greeting": "Thanks, {name}!"
+}

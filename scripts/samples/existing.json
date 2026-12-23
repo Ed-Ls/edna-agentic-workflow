@@ -1,0 +1,13 @@
+{
+  "common": {
+    "actions": {
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "checkout": {
+    "summary": {
+      "title": "Your order"
+    }
+  }
+}

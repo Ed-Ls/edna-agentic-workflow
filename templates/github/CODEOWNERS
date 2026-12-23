@@ -1,0 +1,34 @@
+# Edna template: copy to .github/CODEOWNERS and replace the paths and owners.
+#
+# Protected-zones model
+# ---------------------
+# There is intentionally NO global `*` owner. Files without a rule below need no
+# code-owner review: copy, styles, static pages and other small, low-risk changes
+# ship on a normal PR without waiting for a specific person.
+#
+# The paths below are the protected zones: where a mistake is expensive (auth,
+# money, personal data, infra, shared foundations). With branch protection set to
+# "Require review from Code Owners", a PR touching them needs an owner's approval.
+#
+# Reviewing everything with the same weight doesn't make anything safer.
+# It just makes everything slower.
+
+# Auth and permissions
+/src/auth/                      @<owner-or-team>
+/src/middleware.*               @<owner-or-team>
+
+# API layer and data contracts
+/src/api/                       @<owner-or-team>
+
+# Global state shared by many features
+/src/providers/                 @<owner-or-team>
+/src/stores/                    @<owner-or-team>
+
+# Generated files and their sources
+/src/translations/              @<owner-or-team>
+
+# Infra, CI, dependencies, agent config
+/.github/                       @<owner-or-team>
+/.claude/                       @<owner-or-team>
+/package.json                   @<owner-or-team>
+/<lockfile>                     @<owner-or-team>

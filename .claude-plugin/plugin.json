@@ -1,0 +1,19 @@
+{
+  "name": "edna",
+  "version": "0.1.0",
+  "description": "Edna: a Claude Code workflow that fixes things once. Spec-first flow (pushback, prd, plan), build helpers, review (code-review, contract-check, reviewer panel), shipping, guardrails and learning, plus stack-specific skills for design systems, React and i18n.",
+  "author": {
+    "name": "Eden Louis"
+  },
+  "repository": "https://github.com/Ed-Ls/edna-agentic-workflow",
+  "license": "MIT",
+  "keywords": ["workflow", "spec", "prd", "review", "guardrails"],
+  "skills": [
+    "./skills/flow/",
+    "./skills/build/",
+    "./skills/review/",
+    "./skills/ship/",
+    "./skills/learn/",
+    "./skills/stack/"
+  ]
+}

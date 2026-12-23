@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# Edna template: git pre-push hook (husky, lefthook or .git/hooks).
+# Replace the command with your project's type check.
+
+scripts/silent-on-success.sh pnpm tsc --noEmit

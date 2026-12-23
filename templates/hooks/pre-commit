@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# Edna template: git pre-commit hook (husky, lefthook or .git/hooks).
+# Replace the command with your project's staged lint.
+
+scripts/silent-on-success.sh pnpm lint-staged

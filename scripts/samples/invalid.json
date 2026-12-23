@@ -1,0 +1,10 @@
+{
+  "checkout.summary.pay-button": "Pay now",
+  "checkout.summary.pay-button": "Pay",
+  "Checkout.Summary.Title": "Checkout",
+  "checkout.summary.title": "Your basket",
+  "checkout.summary.empty": "",
+  "checkout.summary.cancel": "Cancel",
+  "checkout.summary.broken": "Hello {name",
+  "checkout": { "nested": "Nope" }
+}
